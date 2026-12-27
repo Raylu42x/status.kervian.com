@@ -60,3 +60,7 @@ If you extend this page, keep that rule: **anything from the URL goes through
 Values from `data.js` are different — you control that file — but note that
 they *are* still interpolated into `innerHTML` in the success branch. That is
 fine as long as `data.js` stays hand-edited and never accepts outside input.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
